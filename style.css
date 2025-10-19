@@ -1,0 +1,128 @@
+@import url("https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Sansation", sans-serif;
+  font-style: normal;
+}
+.testimonial-one {
+  width: 30vw;
+  background-color: rgb(193, 250, 250);
+  margin: 1rem;
+  border: 2px solid black;
+  border-radius: 12px;
+  padding: 1rem;
+}
+.image-role {
+  display: flex;
+  align-items: center;
+  margin-top: 1rem;
+}
+.testimonial-one .image {
+  margin-right: 1rem;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid black;
+  overflow: hidden;
+}
+.testimonial-one .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.person-name {
+  font-size: 1.25rem;
+}
+
+.testimonial-two {
+  width: 50vw;
+  display: flex;
+  align-items: stretch;
+  gap: 0.75rem;
+  margin: 1rem;
+}
+
+.image {
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+.person-details {
+  flex: 1;
+  background-color: #141313;
+  border-radius: 1rem;
+  color: whitesmoke;
+  padding: 1.95rem;
+}
+.rating {
+  font-size: 1.35rem;
+  color: yellow;
+  margin-bottom: 1rem;
+}
+.person-details .person-name {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.person-details .role {
+  opacity: 0.5;
+  margin-bottom: 1rem;
+}
+
+.testimonial-three {
+  width: 60vw;
+  margin: 1rem;
+  padding: 2.15rem;
+  border: 2px solid black;
+  border-radius: 1rem;
+}
+.testimonial-three .content {
+  text-align: center;
+  font-size: 1.15rem;
+  line-height: 1.4;
+}
+.testimonial-three .image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  width: 50%;
+  margin: 0 auto;
+  margin-top: 1rem;
+}
+.temp-img,
+.main-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.temp-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.5;
+}
+.main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.icon {
+  font-size: 1.55rem;
+  margin: 1.5rem;
+}
+.testimonial-three .person-name {
+  text-align: center;
+  margin-top: 0.5rem;
+}
